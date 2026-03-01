@@ -1,0 +1,7 @@
+Launching lib/main.dart on macOS in debug mode...
+Building macOS application...                                   
+/Users/oralhan/Desktop/olymp_math/olymp_math_app/build/macos/Build/Products/Debug/olymp_math_app.app: resource fork, Finder information, or similar detritus not allowed
+Command CodeSign failed with a nonzero exit code
+** BUILD FAILED **
+
+Error: Build process failed

@@ -1,0 +1,24 @@
+Launching lib/main.dart on iPhone 17 Pro in debug mode...
+Running Xcode build...                                          
+Xcode build done.                                            6.6s
+Failed to build iOS app
+Error output from Xcode build:
+↳
+    ** BUILD FAILED **
+
+
+Xcode's output:
+↳
+    Writing result bundle at path:
+    	/var/folders/w_/gfwdc0jx48zfwvsq128kc5k80000gn/T/flutter_tools.5PcfhY/flutter_ios_build_temp_dirzf2j0Q/temporary_xcresult_bundle
+
+    Target debug_unpack_ios failed: Exception: Failed to codesign /Users/oralhan/Desktop/olymp_math/olymp_math_app/build/ios/Debug-iphonesimulator/Flutter.framework/Flutter with identity -.
+    /Users/oralhan/Desktop/olymp_math/olymp_math_app/build/ios/Debug-iphonesimulator/Flutter.framework/Flutter: replacing existing signature
+    /Users/oralhan/Desktop/olymp_math/olymp_math_app/build/ios/Debug-iphonesimulator/Flutter.framework/Flutter: resource fork, Finder information, or similar detritus not allowed
+    Failed to package /Users/oralhan/Desktop/olymp_math/olymp_math_app.
+    Command PhaseScriptExecution failed with a nonzero exit code
+    note: Run script build phase 'Thin Binary' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Runner' from project 'Runner')
+    note: Run script build phase 'Run Script' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Runner' from project 'Runner')
+
+Could not build the application for the simulator.
+Error launching application on iPhone 17 Pro.
